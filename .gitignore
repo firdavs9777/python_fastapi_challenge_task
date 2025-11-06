@@ -1,0 +1,7 @@
+# Add this to .gitignore
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.db
